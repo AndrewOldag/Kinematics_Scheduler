@@ -1,0 +1,2158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kinematics Scheduler//EN
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-8h-R2 → C1
+DTSTART;TZID=America/Los_Angeles:20260405T100000
+DTEND;TZID=America/Los_Angeles:20260405T101000
+UID:58f89aeb-0998-498b-8173-9b087f54aee3
+DESCRIPTION:Transfer root to agar pad. Mount in C1.\nCondition: Control  |
+   Time point: 8.0h  |  Replicate: 2\nImaging starts: 18:10 on 2026-04-05\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-8h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-8h-R2 | C1 → M1
+DTSTART;TZID=America/Los_Angeles:20260405T181000
+DTEND;TZID=America/Los_Angeles:20260405T181500
+UID:0c5f4f5e-d6c1-42c7-9e74-eb36cbf40d7a
+DESCRIPTION:Place C1 on M1. Imaging runs for 30 min.\nDone at: 18:40\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-8h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-8h-R2 | Free C1 & M1
+DTSTART;TZID=America/Los_Angeles:20260405T184000
+DTEND;TZID=America/Los_Angeles:20260405T184500
+UID:cce9e09b-b12c-4ebe-8657-582bee178cd7
+DESCRIPTION:Remove C1 from M1. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-8h-R4 → C2
+DTSTART;TZID=America/Los_Angeles:20260405T101000
+DTEND;TZID=America/Los_Angeles:20260405T101100
+UID:5b0104f4-c178-41be-8156-634fb96757f6
+DESCRIPTION:Transfer root to agar pad. Mount in C2.\nCondition: Control  |
+   Time point: 8.0h  |  Replicate: 4\nImaging starts: 18:11 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-8h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-8h-R4 | C2 → M2
+DTSTART;TZID=America/Los_Angeles:20260405T181100
+DTEND;TZID=America/Los_Angeles:20260405T181600
+UID:24626b8c-e6fc-4ad6-908e-7b48196b6363
+DESCRIPTION:Place C2 on M2. Imaging runs for 30 min.\nDone at: 18:41\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-8h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-8h-R4 | Free C2 & M2
+DTSTART;TZID=America/Los_Angeles:20260405T184100
+DTEND;TZID=America/Los_Angeles:20260405T184600
+UID:c1fcc080-d1be-4fcb-8fdc-874836eeb9e9
+DESCRIPTION:Remove C2 from M2. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-8h-R2 → C3
+DTSTART;TZID=America/Los_Angeles:20260405T101100
+DTEND;TZID=America/Los_Angeles:20260405T101200
+UID:5012a618-6607-4056-8237-427fd9128863
+DESCRIPTION:Transfer root to agar pad. Mount in C3.\nCondition: Drought  |
+   Time point: 8.0h  |  Replicate: 2\nImaging starts: 18:12 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-8h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-8h-R2 | C3 → M3
+DTSTART;TZID=America/Los_Angeles:20260405T181200
+DTEND;TZID=America/Los_Angeles:20260405T181700
+UID:911ef0ab-9358-4fae-8c69-8a2d0530c605
+DESCRIPTION:Place C3 on M3. Imaging runs for 30 min.\nDone at: 18:42\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-8h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-8h-R2 | Free C3 & M3
+DTSTART;TZID=America/Los_Angeles:20260405T184200
+DTEND;TZID=America/Los_Angeles:20260405T184700
+UID:9820d8d1-09c1-48e7-8d03-7b7e3a56a346
+DESCRIPTION:Remove C3 from M3. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-8h-R1 → C4
+DTSTART;TZID=America/Los_Angeles:20260405T101200
+DTEND;TZID=America/Los_Angeles:20260405T101300
+UID:ea741b52-bc32-425e-b13c-03e8a8cc17c2
+DESCRIPTION:Transfer root to agar pad. Mount in C4.\nCondition: Control  |
+   Time point: 8.0h  |  Replicate: 1\nImaging starts: 18:13 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-8h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-8h-R1 | C4 → M4
+DTSTART;TZID=America/Los_Angeles:20260405T181300
+DTEND;TZID=America/Los_Angeles:20260405T181800
+UID:174a73a7-4412-47ab-81e3-bfa4a915b68c
+DESCRIPTION:Place C4 on M4. Imaging runs for 30 min.\nDone at: 18:43\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-8h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-8h-R1 | Free C4 & M4
+DTSTART;TZID=America/Los_Angeles:20260405T184300
+DTEND;TZID=America/Los_Angeles:20260405T184800
+UID:6fb9459a-6b5a-4130-a8e7-f36c084912dc
+DESCRIPTION:Remove C4 from M4. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-8h-R3 → C5
+DTSTART;TZID=America/Los_Angeles:20260405T101300
+DTEND;TZID=America/Los_Angeles:20260405T101400
+UID:aecb9f25-f267-4a9b-b4d8-996d26016d84
+DESCRIPTION:Transfer root to agar pad. Mount in C5.\nCondition: Control  |
+   Time point: 8.0h  |  Replicate: 3\nImaging starts: 18:14 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-8h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-8h-R3 | C5 → M5
+DTSTART;TZID=America/Los_Angeles:20260405T181400
+DTEND;TZID=America/Los_Angeles:20260405T181900
+UID:bfbffb55-26ba-4d2b-b3df-20002b7edc30
+DESCRIPTION:Place C5 on M5. Imaging runs for 30 min.\nDone at: 18:44\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-8h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-8h-R3 | Free C5 & M5
+DTSTART;TZID=America/Los_Angeles:20260405T184400
+DTEND;TZID=America/Los_Angeles:20260405T184900
+UID:38c6ad9a-8824-4136-aa18-0f5d523700ec
+DESCRIPTION:Remove C5 from M5. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-8h-R1 → C6
+DTSTART;TZID=America/Los_Angeles:20260405T101400
+DTEND;TZID=America/Los_Angeles:20260405T101500
+UID:05c17094-f724-40ec-a4c4-22977023f85c
+DESCRIPTION:Transfer root to agar pad. Mount in C6.\nCondition: Drought  |
+   Time point: 8.0h  |  Replicate: 1\nImaging starts: 18:15 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-8h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-8h-R1 | C6 → M6
+DTSTART;TZID=America/Los_Angeles:20260405T181500
+DTEND;TZID=America/Los_Angeles:20260405T182000
+UID:1428b1ed-0e4b-49e6-aadf-3fa654a37ee8
+DESCRIPTION:Place C6 on M6. Imaging runs for 30 min.\nDone at: 18:45\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-8h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-8h-R1 | Free C6 & M6
+DTSTART;TZID=America/Los_Angeles:20260405T184500
+DTEND;TZID=America/Los_Angeles:20260405T185000
+UID:5199fa0c-09a5-4808-88fe-5b8e3e179b44
+DESCRIPTION:Remove C6 from M6. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-8h-R3 → C7
+DTSTART;TZID=America/Los_Angeles:20260405T101500
+DTEND;TZID=America/Los_Angeles:20260405T101600
+UID:0882d19c-c7d0-4f1a-b428-2e7363023d8a
+DESCRIPTION:Transfer root to agar pad. Mount in C7.\nCondition: Drought  |
+   Time point: 8.0h  |  Replicate: 3\nImaging starts: 18:16 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-8h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-8h-R3 | C7 → M7
+DTSTART;TZID=America/Los_Angeles:20260405T181600
+DTEND;TZID=America/Los_Angeles:20260405T182100
+UID:46ce929b-bb21-4636-a2c4-42383bcf8c68
+DESCRIPTION:Place C7 on M7. Imaging runs for 30 min.\nDone at: 18:46\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-8h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-8h-R3 | Free C7 & M7
+DTSTART;TZID=America/Los_Angeles:20260405T184600
+DTEND;TZID=America/Los_Angeles:20260405T185100
+UID:a0fd88ad-a6de-4739-84c5-ff5023c3c861
+DESCRIPTION:Remove C7 from M7. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-8h-R4 → C8
+DTSTART;TZID=America/Los_Angeles:20260405T101600
+DTEND;TZID=America/Los_Angeles:20260405T101700
+UID:53b0a9c4-e85e-4382-b9a0-3c611a18e899
+DESCRIPTION:Transfer root to agar pad. Mount in C8.\nCondition: Drought  |
+   Time point: 8.0h  |  Replicate: 4\nImaging starts: 18:17 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-8h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-8h-R4 | C8 → M8
+DTSTART;TZID=America/Los_Angeles:20260405T181700
+DTEND;TZID=America/Los_Angeles:20260405T182200
+UID:6c0c89f0-734b-42fe-af93-46ce9f2a853e
+DESCRIPTION:Place C8 on M8. Imaging runs for 30 min.\nDone at: 18:47\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-8h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-8h-R4 | Free C8 & M8
+DTSTART;TZID=America/Los_Angeles:20260405T184700
+DTEND;TZID=America/Los_Angeles:20260405T185200
+UID:3bc8ca36-5c9d-4c8d-9d0e-7b4133766108
+DESCRIPTION:Remove C8 from M8. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-16h-R3 → C9
+DTSTART;TZID=America/Los_Angeles:20260404T145000
+DTEND;TZID=America/Los_Angeles:20260404T150000
+UID:1db6ef5c-6708-4049-ae0e-e9eeee424e03
+DESCRIPTION:Transfer root to agar pad. Mount in C9.\nCondition: Control  |
+   Time point: 16.0h  |  Replicate: 3\nImaging starts: 07:00 on 2026-04-05\
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-16h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-16h-R3 | C9 → M1
+DTSTART;TZID=America/Los_Angeles:20260405T070000
+DTEND;TZID=America/Los_Angeles:20260405T070500
+UID:a57c766d-7f0a-4f0f-9b5f-99c505962b2d
+DESCRIPTION:Place C9 on M1. Imaging runs for 30 min.\nDone at: 07:30\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-16h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-16h-R3 | Free C9 & M1
+DTSTART;TZID=America/Los_Angeles:20260405T073000
+DTEND;TZID=America/Los_Angeles:20260405T073500
+UID:23d911e7-583c-4d92-8e49-883f2247d0c6
+DESCRIPTION:Remove C9 from M1. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-16h-R1 → C10
+DTSTART;TZID=America/Los_Angeles:20260404T150000
+DTEND;TZID=America/Los_Angeles:20260404T150100
+UID:6eee0a4d-9cbd-4927-9a12-9ca74b8e2527
+DESCRIPTION:Transfer root to agar pad. Mount in C10.\nCondition: Drought  
+ |  Time point: 16.0h  |  Replicate: 1\nImaging starts: 07:01 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-16h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-16h-R1 | C10 → M2
+DTSTART;TZID=America/Los_Angeles:20260405T070100
+DTEND;TZID=America/Los_Angeles:20260405T070600
+UID:d7f82b15-680b-478c-8fd2-878ea1612f53
+DESCRIPTION:Place C10 on M2. Imaging runs for 30 min.\nDone at: 07:31\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-16h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-16h-R1 | Free C10 & M2
+DTSTART;TZID=America/Los_Angeles:20260405T073100
+DTEND;TZID=America/Los_Angeles:20260405T073600
+UID:1c412ab2-d7e5-488f-8b86-b8a29bd2ce52
+DESCRIPTION:Remove C10 from M2. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-16h-R4 → C11
+DTSTART;TZID=America/Los_Angeles:20260404T150100
+DTEND;TZID=America/Los_Angeles:20260404T150200
+UID:c7b1ca02-1ea0-47d6-bcb9-65fcf410246f
+DESCRIPTION:Transfer root to agar pad. Mount in C11.\nCondition: Drought  
+ |  Time point: 16.0h  |  Replicate: 4\nImaging starts: 07:02 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-16h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-16h-R4 | C11 → M3
+DTSTART;TZID=America/Los_Angeles:20260405T070200
+DTEND;TZID=America/Los_Angeles:20260405T070700
+UID:c6cfb6ad-cb07-41e3-a4e2-d940cf1b414f
+DESCRIPTION:Place C11 on M3. Imaging runs for 30 min.\nDone at: 07:32\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-16h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-16h-R4 | Free C11 & M3
+DTSTART;TZID=America/Los_Angeles:20260405T073200
+DTEND;TZID=America/Los_Angeles:20260405T073700
+UID:ab33c9b8-da24-40ea-a413-4d7041970fca
+DESCRIPTION:Remove C11 from M3. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-16h-R3 → C12
+DTSTART;TZID=America/Los_Angeles:20260404T150200
+DTEND;TZID=America/Los_Angeles:20260404T150300
+UID:3e554c82-fa75-450a-ac01-fb3bf5dbea45
+DESCRIPTION:Transfer root to agar pad. Mount in C12.\nCondition: Drought  
+ |  Time point: 16.0h  |  Replicate: 3\nImaging starts: 07:03 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-16h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-16h-R3 | C12 → M4
+DTSTART;TZID=America/Los_Angeles:20260405T070300
+DTEND;TZID=America/Los_Angeles:20260405T070800
+UID:b6e00653-4d76-448b-810d-da7383ee9227
+DESCRIPTION:Place C12 on M4. Imaging runs for 30 min.\nDone at: 07:33\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-16h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-16h-R3 | Free C12 & M4
+DTSTART;TZID=America/Los_Angeles:20260405T073300
+DTEND;TZID=America/Los_Angeles:20260405T073800
+UID:59e0194a-fce2-4798-8e03-43c205146f18
+DESCRIPTION:Remove C12 from M4. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-16h-R1 → C13
+DTSTART;TZID=America/Los_Angeles:20260404T150300
+DTEND;TZID=America/Los_Angeles:20260404T150400
+UID:27238c9f-9452-4e18-8270-31adf291980e
+DESCRIPTION:Transfer root to agar pad. Mount in C13.\nCondition: Control  
+ |  Time point: 16.0h  |  Replicate: 1\nImaging starts: 07:04 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-16h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-16h-R1 | C13 → M5
+DTSTART;TZID=America/Los_Angeles:20260405T070400
+DTEND;TZID=America/Los_Angeles:20260405T070900
+UID:74598472-a434-427a-8a45-5ab5963a053e
+DESCRIPTION:Place C13 on M5. Imaging runs for 30 min.\nDone at: 07:34\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-16h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-16h-R1 | Free C13 & M5
+DTSTART;TZID=America/Los_Angeles:20260405T073400
+DTEND;TZID=America/Los_Angeles:20260405T073900
+UID:812dabe0-a06f-4a72-a286-414a99e3a81b
+DESCRIPTION:Remove C13 from M5. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-16h-R4 → C14
+DTSTART;TZID=America/Los_Angeles:20260404T150400
+DTEND;TZID=America/Los_Angeles:20260404T150500
+UID:33eb56a5-50b0-4c74-8d57-c032bf17ce8e
+DESCRIPTION:Transfer root to agar pad. Mount in C14.\nCondition: Control  
+ |  Time point: 16.0h  |  Replicate: 4\nImaging starts: 07:05 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-16h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-16h-R4 | C14 → M6
+DTSTART;TZID=America/Los_Angeles:20260405T070500
+DTEND;TZID=America/Los_Angeles:20260405T071000
+UID:4312cfbe-11ba-4e01-813f-1684a2f5ce7a
+DESCRIPTION:Place C14 on M6. Imaging runs for 30 min.\nDone at: 07:35\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-16h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-16h-R4 | Free C14 & M6
+DTSTART;TZID=America/Los_Angeles:20260405T073500
+DTEND;TZID=America/Los_Angeles:20260405T074000
+UID:8ea345d2-9169-40ae-ac6e-fe8f0387a89d
+DESCRIPTION:Remove C14 from M6. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-16h-R2 → C15
+DTSTART;TZID=America/Los_Angeles:20260404T150500
+DTEND;TZID=America/Los_Angeles:20260404T150600
+UID:7deecdf9-2b63-42d3-a7e1-cb56b474d16b
+DESCRIPTION:Transfer root to agar pad. Mount in C15.\nCondition: Drought  
+ |  Time point: 16.0h  |  Replicate: 2\nImaging starts: 07:06 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-16h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-16h-R2 | C15 → M7
+DTSTART;TZID=America/Los_Angeles:20260405T070600
+DTEND;TZID=America/Los_Angeles:20260405T071100
+UID:709bab8e-efdb-4bf3-9661-132dd8b655f9
+DESCRIPTION:Place C15 on M7. Imaging runs for 30 min.\nDone at: 07:36\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-16h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-16h-R2 | Free C15 & M7
+DTSTART;TZID=America/Los_Angeles:20260405T073600
+DTEND;TZID=America/Los_Angeles:20260405T074100
+UID:842661f5-ee99-4604-a143-ad1656b45122
+DESCRIPTION:Remove C15 from M7. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-16h-R2 → C16
+DTSTART;TZID=America/Los_Angeles:20260404T150600
+DTEND;TZID=America/Los_Angeles:20260404T150700
+UID:67bead75-cac5-4971-9644-91a1f53fb507
+DESCRIPTION:Transfer root to agar pad. Mount in C16.\nCondition: Control  
+ |  Time point: 16.0h  |  Replicate: 2\nImaging starts: 07:07 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-16h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-16h-R2 | C16 → M8
+DTSTART;TZID=America/Los_Angeles:20260405T070700
+DTEND;TZID=America/Los_Angeles:20260405T071200
+UID:fcc4bf93-f65c-4a62-a41b-bf39b0992fca
+DESCRIPTION:Place C16 on M8. Imaging runs for 30 min.\nDone at: 07:37\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-16h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-16h-R2 | Free C16 & M8
+DTSTART;TZID=America/Los_Angeles:20260405T073700
+DTEND;TZID=America/Los_Angeles:20260405T074200
+UID:52a99fc0-ceaf-4688-a750-6386437c5132
+DESCRIPTION:Remove C16 from M8. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-4h-R1 → C9
+DTSTART;TZID=America/Los_Angeles:20260405T101700
+DTEND;TZID=America/Los_Angeles:20260405T101800
+UID:9fcc12f9-8b33-435d-9480-d9468d7a46c3
+DESCRIPTION:Transfer root to agar pad. Mount in C9.\nCondition: Control  |
+   Time point: 4.0h  |  Replicate: 1\nImaging starts: 14:18 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-4h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-4h-R1 | C9 → M1
+DTSTART;TZID=America/Los_Angeles:20260405T141800
+DTEND;TZID=America/Los_Angeles:20260405T142300
+UID:79f2cf09-9f28-4135-9275-3cf2815c07fb
+DESCRIPTION:Place C9 on M1. Imaging runs for 30 min.\nDone at: 14:48\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-4h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-4h-R1 | Free C9 & M1
+DTSTART;TZID=America/Los_Angeles:20260405T144800
+DTEND;TZID=America/Los_Angeles:20260405T145300
+UID:394b7e62-d69d-4e87-9739-a53bc996c5dc
+DESCRIPTION:Remove C9 from M1. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-4h-R3 → C9
+DTSTART;TZID=America/Los_Angeles:20260405T144800
+DTEND;TZID=America/Los_Angeles:20260405T145800
+UID:3b7a3227-87d1-4e11-bd07-2bcf58066b63
+DESCRIPTION:Transfer root to agar pad. Mount in C9.\nCondition: Drought  |
+   Time point: 4.0h  |  Replicate: 3\nImaging starts: 18:58 on 2026-04-05\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-4h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-4h-R3 | C9 → M2
+DTSTART;TZID=America/Los_Angeles:20260405T185800
+DTEND;TZID=America/Los_Angeles:20260405T190300
+UID:72003e67-028e-48ea-afd1-e518158d94d6
+DESCRIPTION:Place C9 on M2. Imaging runs for 30 min.\nDone at: 19:28\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-4h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-4h-R3 | Free C9 & M2
+DTSTART;TZID=America/Los_Angeles:20260405T192800
+DTEND;TZID=America/Los_Angeles:20260405T193300
+UID:231a6bfa-86d0-4922-ac6b-0bf5e6d6799a
+DESCRIPTION:Remove C9 from M2. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-4h-R4 → C10
+DTSTART;TZID=America/Los_Angeles:20260405T101800
+DTEND;TZID=America/Los_Angeles:20260405T101900
+UID:5420f84d-f4d1-4fe4-b9e9-356e3cb3d353
+DESCRIPTION:Transfer root to agar pad. Mount in C10.\nCondition: Drought  
+ |  Time point: 4.0h  |  Replicate: 4\nImaging starts: 14:19 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-4h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-4h-R4 | C10 → M3
+DTSTART;TZID=America/Los_Angeles:20260405T141900
+DTEND;TZID=America/Los_Angeles:20260405T142400
+UID:564e800f-4388-44ef-a953-60019ae4c780
+DESCRIPTION:Place C10 on M3. Imaging runs for 30 min.\nDone at: 14:49\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-4h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-4h-R4 | Free C10 & M3
+DTSTART;TZID=America/Los_Angeles:20260405T144900
+DTEND;TZID=America/Los_Angeles:20260405T145400
+UID:c793762c-8374-4485-91ef-8d4ff47298ef
+DESCRIPTION:Remove C10 from M3. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-4h-R2 → C10
+DTSTART;TZID=America/Los_Angeles:20260405T145800
+DTEND;TZID=America/Los_Angeles:20260405T145900
+UID:93ac1f26-4028-4664-a318-ee18e9e83ed0
+DESCRIPTION:Transfer root to agar pad. Mount in C10.\nCondition: Control  
+ |  Time point: 4.0h  |  Replicate: 2\nImaging starts: 18:59 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-4h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-4h-R2 | C10 → M4
+DTSTART;TZID=America/Los_Angeles:20260405T185900
+DTEND;TZID=America/Los_Angeles:20260405T190400
+UID:6598bd12-e345-48b1-9b7c-605fef0563d5
+DESCRIPTION:Place C10 on M4. Imaging runs for 30 min.\nDone at: 19:29\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-4h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-4h-R2 | Free C10 & M4
+DTSTART;TZID=America/Los_Angeles:20260405T192900
+DTEND;TZID=America/Los_Angeles:20260405T193400
+UID:7be447dd-2c68-4293-b468-326704d4f72b
+DESCRIPTION:Remove C10 from M4. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-4h-R1 → C11
+DTSTART;TZID=America/Los_Angeles:20260405T101900
+DTEND;TZID=America/Los_Angeles:20260405T102000
+UID:4eb99fc2-9cc4-417d-9904-f9d324095ba4
+DESCRIPTION:Transfer root to agar pad. Mount in C11.\nCondition: Drought  
+ |  Time point: 4.0h  |  Replicate: 1\nImaging starts: 14:20 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-4h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-4h-R1 | C11 → M5
+DTSTART;TZID=America/Los_Angeles:20260405T142000
+DTEND;TZID=America/Los_Angeles:20260405T142500
+UID:7c3d53a6-2abb-4db3-bbb5-ae56fac5fa50
+DESCRIPTION:Place C11 on M5. Imaging runs for 30 min.\nDone at: 14:50\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-4h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-4h-R1 | Free C11 & M5
+DTSTART;TZID=America/Los_Angeles:20260405T145000
+DTEND;TZID=America/Los_Angeles:20260405T145500
+UID:0fa60586-c9fe-4490-b1d3-2178feb9bc88
+DESCRIPTION:Remove C11 from M5. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-4h-R3 → C11
+DTSTART;TZID=America/Los_Angeles:20260405T145900
+DTEND;TZID=America/Los_Angeles:20260405T150000
+UID:14f9851d-0a20-4986-ab35-8e4845101f01
+DESCRIPTION:Transfer root to agar pad. Mount in C11.\nCondition: Control  
+ |  Time point: 4.0h  |  Replicate: 3\nImaging starts: 19:00 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-4h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-4h-R3 | C11 → M6
+DTSTART;TZID=America/Los_Angeles:20260405T190000
+DTEND;TZID=America/Los_Angeles:20260405T190500
+UID:e6cbdd8c-7b27-4c08-ac06-da19a41b94aa
+DESCRIPTION:Place C11 on M6. Imaging runs for 30 min.\nDone at: 19:30\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-4h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-4h-R3 | Free C11 & M6
+DTSTART;TZID=America/Los_Angeles:20260405T193000
+DTEND;TZID=America/Los_Angeles:20260405T193500
+UID:75fa6cfa-0c50-4fd9-8093-c0aa9502354e
+DESCRIPTION:Remove C11 from M6. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-4h-R4 → C12
+DTSTART;TZID=America/Los_Angeles:20260405T102000
+DTEND;TZID=America/Los_Angeles:20260405T102100
+UID:072c98c0-05d1-4ecb-b079-ff1e617dd004
+DESCRIPTION:Transfer root to agar pad. Mount in C12.\nCondition: Control  
+ |  Time point: 4.0h  |  Replicate: 4\nImaging starts: 14:21 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-4h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-4h-R4 | C12 → M7
+DTSTART;TZID=America/Los_Angeles:20260405T142100
+DTEND;TZID=America/Los_Angeles:20260405T142600
+UID:b0c4c824-5320-4034-a883-2ab1d4207646
+DESCRIPTION:Place C12 on M7. Imaging runs for 30 min.\nDone at: 14:51\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-4h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-4h-R4 | Free C12 & M7
+DTSTART;TZID=America/Los_Angeles:20260405T145100
+DTEND;TZID=America/Los_Angeles:20260405T145600
+UID:8995845d-eacf-42e7-b23c-ed2843324c56
+DESCRIPTION:Remove C12 from M7. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-4h-R2 → C12
+DTSTART;TZID=America/Los_Angeles:20260405T150000
+DTEND;TZID=America/Los_Angeles:20260405T150100
+UID:5eeac082-4b0f-4691-ac08-f3d4f1787cae
+DESCRIPTION:Transfer root to agar pad. Mount in C12.\nCondition: Drought  
+ |  Time point: 4.0h  |  Replicate: 2\nImaging starts: 19:01 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-4h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-4h-R2 | C12 → M8
+DTSTART;TZID=America/Los_Angeles:20260405T190100
+DTEND;TZID=America/Los_Angeles:20260405T190600
+UID:594b72d8-f190-43b2-b418-18eee248a75c
+DESCRIPTION:Place C12 on M8. Imaging runs for 30 min.\nDone at: 19:31\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-4h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-4h-R2 | Free C12 & M8
+DTSTART;TZID=America/Los_Angeles:20260405T193100
+DTEND;TZID=America/Los_Angeles:20260405T193600
+UID:1fb0f4a6-acb3-4ced-92fa-7b89176f0037
+DESCRIPTION:Remove C12 from M8. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-2h-R4 → C1
+DTSTART;TZID=America/Los_Angeles:20260405T190000
+DTEND;TZID=America/Los_Angeles:20260405T191000
+UID:903c55dd-97c8-4e4c-9bf8-a16bd88f043c
+DESCRIPTION:Transfer root to agar pad. Mount in C1.\nCondition: Control  |
+   Time point: 2.0h  |  Replicate: 4\nImaging starts: 21:10 on 2026-04-05\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-2h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-2h-R4 | C1 → M1
+DTSTART;TZID=America/Los_Angeles:20260405T211000
+DTEND;TZID=America/Los_Angeles:20260405T211500
+UID:da65254f-ad40-4bf8-98a3-e3970a60bd47
+DESCRIPTION:Place C1 on M1. Imaging runs for 30 min.\nDone at: 21:40\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-2h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-2h-R4 | Free C1 & M1
+DTSTART;TZID=America/Los_Angeles:20260405T214000
+DTEND;TZID=America/Los_Angeles:20260405T214500
+UID:4459da1f-074a-4981-984a-a48148eb4b32
+DESCRIPTION:Remove C1 from M1. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-2h-R4 → C2
+DTSTART;TZID=America/Los_Angeles:20260405T191000
+DTEND;TZID=America/Los_Angeles:20260405T191100
+UID:c95b4352-9719-4b44-a4df-98d918bcd21c
+DESCRIPTION:Transfer root to agar pad. Mount in C2.\nCondition: Drought  |
+   Time point: 2.0h  |  Replicate: 4\nImaging starts: 21:11 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-2h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-2h-R4 | C2 → M2
+DTSTART;TZID=America/Los_Angeles:20260405T211100
+DTEND;TZID=America/Los_Angeles:20260405T211600
+UID:9595850a-b7bc-4752-b78f-a30067b5a325
+DESCRIPTION:Place C2 on M2. Imaging runs for 30 min.\nDone at: 21:41\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-2h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-2h-R4 | Free C2 & M2
+DTSTART;TZID=America/Los_Angeles:20260405T214100
+DTEND;TZID=America/Los_Angeles:20260405T214600
+UID:37e0133f-17db-4d34-afe9-6ad30acd7f13
+DESCRIPTION:Remove C2 from M2. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-2h-R2 → C3
+DTSTART;TZID=America/Los_Angeles:20260405T191100
+DTEND;TZID=America/Los_Angeles:20260405T191200
+UID:c21a86a7-ff54-42bf-864c-826190334e44
+DESCRIPTION:Transfer root to agar pad. Mount in C3.\nCondition: Control  |
+   Time point: 2.0h  |  Replicate: 2\nImaging starts: 21:12 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-2h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-2h-R2 | C3 → M3
+DTSTART;TZID=America/Los_Angeles:20260405T211200
+DTEND;TZID=America/Los_Angeles:20260405T211700
+UID:78727e34-1836-4ef0-9a4e-772c95b1b91a
+DESCRIPTION:Place C3 on M3. Imaging runs for 30 min.\nDone at: 21:42\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-2h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-2h-R2 | Free C3 & M3
+DTSTART;TZID=America/Los_Angeles:20260405T214200
+DTEND;TZID=America/Los_Angeles:20260405T214700
+UID:d98c9c40-d77c-4856-94b2-c51bf0bcd274
+DESCRIPTION:Remove C3 from M3. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-2h-R3 → C4
+DTSTART;TZID=America/Los_Angeles:20260405T191200
+DTEND;TZID=America/Los_Angeles:20260405T191300
+UID:39c971d0-285f-4c9d-bd8e-f5f8f7de894e
+DESCRIPTION:Transfer root to agar pad. Mount in C4.\nCondition: Control  |
+   Time point: 2.0h  |  Replicate: 3\nImaging starts: 21:13 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-2h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-2h-R3 | C4 → M4
+DTSTART;TZID=America/Los_Angeles:20260405T211300
+DTEND;TZID=America/Los_Angeles:20260405T211800
+UID:a91c3e25-2238-4e95-b0af-f13b2e2be93f
+DESCRIPTION:Place C4 on M4. Imaging runs for 30 min.\nDone at: 21:43\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-2h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-2h-R3 | Free C4 & M4
+DTSTART;TZID=America/Los_Angeles:20260405T214300
+DTEND;TZID=America/Los_Angeles:20260405T214800
+UID:448edb12-2993-4557-ac35-6a57fd8431fa
+DESCRIPTION:Remove C4 from M4. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-2h-R3 → C5
+DTSTART;TZID=America/Los_Angeles:20260405T191300
+DTEND;TZID=America/Los_Angeles:20260405T191400
+UID:e3813ef4-c2b9-425c-9fd1-63b061165eef
+DESCRIPTION:Transfer root to agar pad. Mount in C5.\nCondition: Drought  |
+   Time point: 2.0h  |  Replicate: 3\nImaging starts: 21:14 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-2h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-2h-R3 | C5 → M5
+DTSTART;TZID=America/Los_Angeles:20260405T211400
+DTEND;TZID=America/Los_Angeles:20260405T211900
+UID:bbcc3214-356f-40b5-a972-84b4899873ef
+DESCRIPTION:Place C5 on M5. Imaging runs for 30 min.\nDone at: 21:44\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-2h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-2h-R3 | Free C5 & M5
+DTSTART;TZID=America/Los_Angeles:20260405T214400
+DTEND;TZID=America/Los_Angeles:20260405T214900
+UID:a7641d56-2809-4779-9ede-5e6288ceadfc
+DESCRIPTION:Remove C5 from M5. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-2h-R2 → C6
+DTSTART;TZID=America/Los_Angeles:20260405T191400
+DTEND;TZID=America/Los_Angeles:20260405T191500
+UID:abd9f5aa-1a1a-43b1-b1f6-54392dee62be
+DESCRIPTION:Transfer root to agar pad. Mount in C6.\nCondition: Drought  |
+   Time point: 2.0h  |  Replicate: 2\nImaging starts: 21:15 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-2h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-2h-R2 | C6 → M6
+DTSTART;TZID=America/Los_Angeles:20260405T211500
+DTEND;TZID=America/Los_Angeles:20260405T212000
+UID:284ca835-8e9d-443f-968e-fabc393fbfbd
+DESCRIPTION:Place C6 on M6. Imaging runs for 30 min.\nDone at: 21:45\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-2h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-2h-R2 | Free C6 & M6
+DTSTART;TZID=America/Los_Angeles:20260405T214500
+DTEND;TZID=America/Los_Angeles:20260405T215000
+UID:3d5bf71c-34f2-4fe4-b2aa-9302bc7ecfc0
+DESCRIPTION:Remove C6 from M6. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-2h-R1 → C7
+DTSTART;TZID=America/Los_Angeles:20260405T191500
+DTEND;TZID=America/Los_Angeles:20260405T191600
+UID:b42ca5fe-dd1d-4f59-a2d7-c5e44b64740f
+DESCRIPTION:Transfer root to agar pad. Mount in C7.\nCondition: Control  |
+   Time point: 2.0h  |  Replicate: 1\nImaging starts: 21:16 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-2h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-2h-R1 | C7 → M7
+DTSTART;TZID=America/Los_Angeles:20260405T211600
+DTEND;TZID=America/Los_Angeles:20260405T212100
+UID:74464266-339b-4b67-8375-4836aefb4922
+DESCRIPTION:Place C7 on M7. Imaging runs for 30 min.\nDone at: 21:46\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-2h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-2h-R1 | Free C7 & M7
+DTSTART;TZID=America/Los_Angeles:20260405T214600
+DTEND;TZID=America/Los_Angeles:20260405T215100
+UID:ea066544-24d6-47d9-a83f-187405b72984
+DESCRIPTION:Remove C7 from M7. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-2h-R1 → C8
+DTSTART;TZID=America/Los_Angeles:20260405T191600
+DTEND;TZID=America/Los_Angeles:20260405T191700
+UID:d252f582-83a0-44f5-85da-4268793a97f5
+DESCRIPTION:Transfer root to agar pad. Mount in C8.\nCondition: Drought  |
+   Time point: 2.0h  |  Replicate: 1\nImaging starts: 21:17 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-2h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-2h-R1 | C8 → M8
+DTSTART;TZID=America/Los_Angeles:20260405T211700
+DTEND;TZID=America/Los_Angeles:20260405T212200
+UID:a7d3aec7-56bf-4cea-9220-5f2c03fef181
+DESCRIPTION:Place C8 on M8. Imaging runs for 30 min.\nDone at: 21:47\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-2h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-2h-R1 | Free C8 & M8
+DTSTART;TZID=America/Los_Angeles:20260405T214700
+DTEND;TZID=America/Los_Angeles:20260405T215200
+UID:2703fd31-c542-438e-b2ed-858f935bd8d5
+DESCRIPTION:Remove C8 from M8. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-1h-R2 → C9
+DTSTART;TZID=America/Los_Angeles:20260405T192800
+DTEND;TZID=America/Los_Angeles:20260405T193800
+UID:249ebca9-f3fe-4beb-b1ec-ea2e3ee06c00
+DESCRIPTION:Transfer root to agar pad. Mount in C9.\nCondition: Drought  |
+   Time point: 1.0h  |  Replicate: 2\nImaging starts: 20:38 on 2026-04-05\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-1h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-1h-R2 | C9 → M1
+DTSTART;TZID=America/Los_Angeles:20260405T203800
+DTEND;TZID=America/Los_Angeles:20260405T204300
+UID:97838413-cf6d-4c9c-bd76-dcd048daf74d
+DESCRIPTION:Place C9 on M1. Imaging runs for 30 min.\nDone at: 21:08\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-1h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-1h-R2 | Free C9 & M1
+DTSTART;TZID=America/Los_Angeles:20260405T210800
+DTEND;TZID=America/Los_Angeles:20260405T211300
+UID:e0bc73f7-90f4-48d8-8a8f-c68f467e30ed
+DESCRIPTION:Remove C9 from M1. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-1h-R1 → C10
+DTSTART;TZID=America/Los_Angeles:20260405T193800
+DTEND;TZID=America/Los_Angeles:20260405T193900
+UID:2bd2c97b-b9d4-4de7-bca8-28b70f99783e
+DESCRIPTION:Transfer root to agar pad. Mount in C10.\nCondition: Drought  
+ |  Time point: 1.0h  |  Replicate: 1\nImaging starts: 20:39 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-1h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-1h-R1 | C10 → M2
+DTSTART;TZID=America/Los_Angeles:20260405T203900
+DTEND;TZID=America/Los_Angeles:20260405T204400
+UID:593f797b-5e88-4b21-8a0f-261ba3a28667
+DESCRIPTION:Place C10 on M2. Imaging runs for 30 min.\nDone at: 21:09\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-1h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-1h-R1 | Free C10 & M2
+DTSTART;TZID=America/Los_Angeles:20260405T210900
+DTEND;TZID=America/Los_Angeles:20260405T211400
+UID:07e8fd47-6c90-4cf4-baf3-6fb98e8a355f
+DESCRIPTION:Remove C10 from M2. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-1h-R4 → C11
+DTSTART;TZID=America/Los_Angeles:20260405T193900
+DTEND;TZID=America/Los_Angeles:20260405T194000
+UID:f80f6741-39c7-40c6-9192-1382739d03f5
+DESCRIPTION:Transfer root to agar pad. Mount in C11.\nCondition: Control  
+ |  Time point: 1.0h  |  Replicate: 4\nImaging starts: 20:40 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-1h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-1h-R4 | C11 → M3
+DTSTART;TZID=America/Los_Angeles:20260405T204000
+DTEND;TZID=America/Los_Angeles:20260405T204500
+UID:edeefcb3-0e4c-468f-9479-25b9853871f8
+DESCRIPTION:Place C11 on M3. Imaging runs for 30 min.\nDone at: 21:10\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-1h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-1h-R4 | Free C11 & M3
+DTSTART;TZID=America/Los_Angeles:20260405T211000
+DTEND;TZID=America/Los_Angeles:20260405T211500
+UID:8abf1856-7530-4bb9-8b23-6019515b980c
+DESCRIPTION:Remove C11 from M3. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-1h-R3 → C12
+DTSTART;TZID=America/Los_Angeles:20260405T194000
+DTEND;TZID=America/Los_Angeles:20260405T194100
+UID:a6461718-c114-463d-b239-23229995d88b
+DESCRIPTION:Transfer root to agar pad. Mount in C12.\nCondition: Drought  
+ |  Time point: 1.0h  |  Replicate: 3\nImaging starts: 20:41 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-1h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-1h-R3 | C12 → M4
+DTSTART;TZID=America/Los_Angeles:20260405T204100
+DTEND;TZID=America/Los_Angeles:20260405T204600
+UID:f23cdbdf-8e20-4041-b1df-6df42d63fc30
+DESCRIPTION:Place C12 on M4. Imaging runs for 30 min.\nDone at: 21:11\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-1h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-1h-R3 | Free C12 & M4
+DTSTART;TZID=America/Los_Angeles:20260405T211100
+DTEND;TZID=America/Los_Angeles:20260405T211600
+UID:41499524-30ab-45e4-81b0-ca703b1e8cf3
+DESCRIPTION:Remove C12 from M4. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-1h-R1 → C9
+DTSTART;TZID=America/Los_Angeles:20260405T210800
+DTEND;TZID=America/Los_Angeles:20260405T211800
+UID:4c70fadf-54db-4cf7-8341-7f20d69390a7
+DESCRIPTION:Transfer root to agar pad. Mount in C9.\nCondition: Control  |
+   Time point: 1.0h  |  Replicate: 1\nImaging starts: 22:18 on 2026-04-05\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-1h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-1h-R1 | C9 → M5
+DTSTART;TZID=America/Los_Angeles:20260405T221800
+DTEND;TZID=America/Los_Angeles:20260405T222300
+UID:1718cd53-b951-48c1-b529-efe1d122eaba
+DESCRIPTION:Place C9 on M5. Imaging runs for 30 min.\nDone at: 22:48\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-1h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-1h-R1 | Free C9 & M5
+DTSTART;TZID=America/Los_Angeles:20260405T224800
+DTEND;TZID=America/Los_Angeles:20260405T225300
+UID:017e8fa8-0150-4189-a5c4-c7b1c41b049b
+DESCRIPTION:Remove C9 from M5. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-1h-R2 → C10
+DTSTART;TZID=America/Los_Angeles:20260405T211800
+DTEND;TZID=America/Los_Angeles:20260405T211900
+UID:abc7eca5-5a49-4e98-925b-3ef46b5bf030
+DESCRIPTION:Transfer root to agar pad. Mount in C10.\nCondition: Control  
+ |  Time point: 1.0h  |  Replicate: 2\nImaging starts: 22:19 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-1h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-1h-R2 | C10 → M6
+DTSTART;TZID=America/Los_Angeles:20260405T221900
+DTEND;TZID=America/Los_Angeles:20260405T222400
+UID:c0b8542c-5c0a-4642-a634-871cc06d050c
+DESCRIPTION:Place C10 on M6. Imaging runs for 30 min.\nDone at: 22:49\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-1h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-1h-R2 | Free C10 & M6
+DTSTART;TZID=America/Los_Angeles:20260405T224900
+DTEND;TZID=America/Los_Angeles:20260405T225400
+UID:1774b091-5c69-4778-a513-e08b48e10983
+DESCRIPTION:Remove C10 from M6. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-1h-R4 → C11
+DTSTART;TZID=America/Los_Angeles:20260405T211900
+DTEND;TZID=America/Los_Angeles:20260405T212000
+UID:56b1b948-5aaf-48d7-be51-ad3010a61e58
+DESCRIPTION:Transfer root to agar pad. Mount in C11.\nCondition: Drought  
+ |  Time point: 1.0h  |  Replicate: 4\nImaging starts: 22:20 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-1h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-1h-R4 | C11 → M7
+DTSTART;TZID=America/Los_Angeles:20260405T222000
+DTEND;TZID=America/Los_Angeles:20260405T222500
+UID:fa9def01-da47-41bc-aa99-6c0e99a3e930
+DESCRIPTION:Place C11 on M7. Imaging runs for 30 min.\nDone at: 22:50\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-1h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-1h-R4 | Free C11 & M7
+DTSTART;TZID=America/Los_Angeles:20260405T225000
+DTEND;TZID=America/Los_Angeles:20260405T225500
+UID:6eefcf2a-2870-4bf8-a00e-4c4cc0624a5a
+DESCRIPTION:Remove C11 from M7. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-1h-R3 → C12
+DTSTART;TZID=America/Los_Angeles:20260405T212000
+DTEND;TZID=America/Los_Angeles:20260405T212100
+UID:f0a1a2b5-7140-4260-a738-35b677c531c3
+DESCRIPTION:Transfer root to agar pad. Mount in C12.\nCondition: Control  
+ |  Time point: 1.0h  |  Replicate: 3\nImaging starts: 22:21 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-1h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-1h-R3 | C12 → M8
+DTSTART;TZID=America/Los_Angeles:20260405T222100
+DTEND;TZID=America/Los_Angeles:20260405T222600
+UID:09ca20ad-63dc-442f-a9c1-25e26b4a32b6
+DESCRIPTION:Place C12 on M8. Imaging runs for 30 min.\nDone at: 22:51\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-1h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-1h-R3 | Free C12 & M8
+DTSTART;TZID=America/Los_Angeles:20260405T225100
+DTEND;TZID=America/Los_Angeles:20260405T225600
+UID:f11a13be-332b-4930-ad3c-f7cb610f023c
+DESCRIPTION:Remove C12 from M8. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-0.5h-R2 → C1
+DTSTART;TZID=America/Los_Angeles:20260405T214000
+DTEND;TZID=America/Los_Angeles:20260405T215000
+UID:91b2c44d-d450-4fba-9a1f-b366bf27b3c6
+DESCRIPTION:Transfer root to agar pad. Mount in C1.\nCondition: Control  |
+   Time point: 0.5h  |  Replicate: 2\nImaging starts: 22:20 on 2026-04-05\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-0.5h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-0.5h-R2 | C1 → M1
+DTSTART;TZID=America/Los_Angeles:20260405T222000
+DTEND;TZID=America/Los_Angeles:20260405T222500
+UID:0a9144ff-5fdf-4e41-8d92-ecab71cb7e8d
+DESCRIPTION:Place C1 on M1. Imaging runs for 30 min.\nDone at: 22:50\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-0.5h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-0.5h-R2 | Free C1 & M1
+DTSTART;TZID=America/Los_Angeles:20260405T225000
+DTEND;TZID=America/Los_Angeles:20260405T225500
+UID:1a592902-ae5a-4a80-adb3-9d3dd216f758
+DESCRIPTION:Remove C1 from M1. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-0.5h-R1 → C2
+DTSTART;TZID=America/Los_Angeles:20260405T215000
+DTEND;TZID=America/Los_Angeles:20260405T215100
+UID:84632aed-ecad-4800-ae3f-3426445f7adb
+DESCRIPTION:Transfer root to agar pad. Mount in C2.\nCondition: Control  |
+   Time point: 0.5h  |  Replicate: 1\nImaging starts: 22:21 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-0.5h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-0.5h-R1 | C2 → M2
+DTSTART;TZID=America/Los_Angeles:20260405T222100
+DTEND;TZID=America/Los_Angeles:20260405T222600
+UID:635301db-fbea-4811-bf96-93a7d2fe4717
+DESCRIPTION:Place C2 on M2. Imaging runs for 30 min.\nDone at: 22:51\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-0.5h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-0.5h-R1 | Free C2 & M2
+DTSTART;TZID=America/Los_Angeles:20260405T225100
+DTEND;TZID=America/Los_Angeles:20260405T225600
+UID:a2d505b5-b556-4b0e-abc7-0709b9e29f01
+DESCRIPTION:Remove C2 from M2. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-0.5h-R1 → C3
+DTSTART;TZID=America/Los_Angeles:20260405T215100
+DTEND;TZID=America/Los_Angeles:20260405T215200
+UID:6072b1f7-4ed8-405d-b70e-ac743322dc94
+DESCRIPTION:Transfer root to agar pad. Mount in C3.\nCondition: Drought  |
+   Time point: 0.5h  |  Replicate: 1\nImaging starts: 22:22 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-0.5h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-0.5h-R1 | C3 → M3
+DTSTART;TZID=America/Los_Angeles:20260405T222200
+DTEND;TZID=America/Los_Angeles:20260405T222700
+UID:1097e243-2239-4b09-b132-4d7578496a4f
+DESCRIPTION:Place C3 on M3. Imaging runs for 30 min.\nDone at: 22:52\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-0.5h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-0.5h-R1 | Free C3 & M3
+DTSTART;TZID=America/Los_Angeles:20260405T225200
+DTEND;TZID=America/Los_Angeles:20260405T225700
+UID:9b097d6b-8978-46d7-98d2-d0b4eb718aa5
+DESCRIPTION:Remove C3 from M3. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-0.5h-R2 → C4
+DTSTART;TZID=America/Los_Angeles:20260405T215200
+DTEND;TZID=America/Los_Angeles:20260405T215300
+UID:5fbf37fa-36e1-4649-839d-f971b1ce585e
+DESCRIPTION:Transfer root to agar pad. Mount in C4.\nCondition: Drought  |
+   Time point: 0.5h  |  Replicate: 2\nImaging starts: 22:23 on 2026-04-05\n
+ \nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-0.5h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-0.5h-R2 | C4 → M4
+DTSTART;TZID=America/Los_Angeles:20260405T222300
+DTEND;TZID=America/Los_Angeles:20260405T222800
+UID:29de7c21-0e2b-4626-b566-fd143a169d2c
+DESCRIPTION:Place C4 on M4. Imaging runs for 30 min.\nDone at: 22:53\nNote
+ : Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-0.5h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-0.5h-R2 | Free C4 & M4
+DTSTART;TZID=America/Los_Angeles:20260405T225300
+DTEND;TZID=America/Los_Angeles:20260405T225800
+UID:04f2a4f5-8d83-460c-abf0-2da922d5e364
+DESCRIPTION:Remove C4 from M4. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-0.5h-R4 → C13
+DTSTART;TZID=America/Los_Angeles:20260405T123000
+DTEND;TZID=America/Los_Angeles:20260405T124000
+UID:baf8540f-d952-4571-942e-56fecb15d1ce
+DESCRIPTION:Transfer root to agar pad. Mount in C13.\nCondition: Control  
+ |  Time point: 0.5h  |  Replicate: 4\nImaging starts: 13:10 on 2026-04-05\
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-0.5h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-0.5h-R4 | C13 → M5
+DTSTART;TZID=America/Los_Angeles:20260405T131000
+DTEND;TZID=America/Los_Angeles:20260405T131500
+UID:5b52aaf1-4a48-4035-9562-8d961e2be8ac
+DESCRIPTION:Place C13 on M5. Imaging runs for 30 min.\nDone at: 13:40\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-0.5h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-0.5h-R4 | Free C13 & M5
+DTSTART;TZID=America/Los_Angeles:20260405T134000
+DTEND;TZID=America/Los_Angeles:20260405T134500
+UID:7eb58bb6-757f-4646-b8aa-7247716916ab
+DESCRIPTION:Remove C13 from M5. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-0.5h-R3 → C13
+DTSTART;TZID=America/Los_Angeles:20260405T134000
+DTEND;TZID=America/Los_Angeles:20260405T135000
+UID:f794b6e6-5c8a-4d3f-8811-5d29c89e67ae
+DESCRIPTION:Transfer root to agar pad. Mount in C13.\nCondition: Control  
+ |  Time point: 0.5h  |  Replicate: 3\nImaging starts: 14:20 on 2026-04-05\
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-0.5h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-0.5h-R3 | C13 → M6
+DTSTART;TZID=America/Los_Angeles:20260405T142000
+DTEND;TZID=America/Los_Angeles:20260405T142500
+UID:f2fe9598-b580-4426-bdfb-04d8c082d05e
+DESCRIPTION:Place C13 on M6. Imaging runs for 30 min.\nDone at: 14:50\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-0.5h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-0.5h-R3 | Free C13 & M6
+DTSTART;TZID=America/Los_Angeles:20260405T145000
+DTEND;TZID=America/Los_Angeles:20260405T145500
+UID:84b63f41-fc85-4f54-99da-612a66c0c763
+DESCRIPTION:Remove C13 from M6. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-0.5h-R4 → C13
+DTSTART;TZID=America/Los_Angeles:20260405T150100
+DTEND;TZID=America/Los_Angeles:20260405T150200
+UID:f61a57af-43dd-40cc-865a-667de97b5a44
+DESCRIPTION:Transfer root to agar pad. Mount in C13.\nCondition: Drought  
+ |  Time point: 0.5h  |  Replicate: 4\nImaging starts: 15:32 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-0.5h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-0.5h-R4 | C13 → M7
+DTSTART;TZID=America/Los_Angeles:20260405T153200
+DTEND;TZID=America/Los_Angeles:20260405T153700
+UID:a384c6b8-c339-4e0b-be59-07eb3a31ab21
+DESCRIPTION:Place C13 on M7. Imaging runs for 30 min.\nDone at: 16:02\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-0.5h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-0.5h-R4 | Free C13 & M7
+DTSTART;TZID=America/Los_Angeles:20260405T160200
+DTEND;TZID=America/Los_Angeles:20260405T160700
+UID:01314ded-358e-4dd2-8817-2388c29f0550
+DESCRIPTION:Remove C13 from M7. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-0.5h-R3 → C13
+DTSTART;TZID=America/Los_Angeles:20260405T160200
+DTEND;TZID=America/Los_Angeles:20260405T161200
+UID:5c42d7e2-9cda-47e9-b803-9993275272dd
+DESCRIPTION:Transfer root to agar pad. Mount in C13.\nCondition: Drought  
+ |  Time point: 0.5h  |  Replicate: 3\nImaging starts: 16:42 on 2026-04-05\
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-0.5h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-0.5h-R3 | C13 → M8
+DTSTART;TZID=America/Los_Angeles:20260405T164200
+DTEND;TZID=America/Los_Angeles:20260405T164700
+UID:18fd8379-0bdf-45bc-a418-2ce4fa2e8aa2
+DESCRIPTION:Place C13 on M8. Imaging runs for 30 min.\nDone at: 17:12\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-0.5h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-0.5h-R3 | Free C13 & M8
+DTSTART;TZID=America/Los_Angeles:20260405T171200
+DTEND;TZID=America/Los_Angeles:20260405T171700
+UID:62141353-8c05-43e6-b4ec-695804ae0737
+DESCRIPTION:Remove C13 from M8. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-0h-R1 → C14
+DTSTART;TZID=America/Los_Angeles:20260405T102100
+DTEND;TZID=America/Los_Angeles:20260405T102200
+UID:1184b20b-0ead-429a-9005-2f893527e8b1
+DESCRIPTION:Transfer root to agar pad. Mount in C14.\nCondition: Drought  
+ |  Time point: 0.0h  |  Replicate: 1\nImaging starts: 10:22 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-0h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-0h-R1 | C14 → M1
+DTSTART;TZID=America/Los_Angeles:20260405T102200
+DTEND;TZID=America/Los_Angeles:20260405T102700
+UID:3f98e817-a0a7-4aff-bfc1-a3eb272d1499
+DESCRIPTION:Place C14 on M1. Imaging runs for 30 min.\nDone at: 10:52\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-0h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-0h-R1 | Free C14 & M1
+DTSTART;TZID=America/Los_Angeles:20260405T105200
+DTEND;TZID=America/Los_Angeles:20260405T105700
+UID:bae9cdc7-1f58-455d-ba5b-abd13be87d57
+DESCRIPTION:Remove C14 from M1. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-0h-R2 → C13
+DTSTART;TZID=America/Los_Angeles:20260405T171200
+DTEND;TZID=America/Los_Angeles:20260405T172200
+UID:8d12b419-4a2d-4311-8a2c-02f55ff4b92f
+DESCRIPTION:Transfer root to agar pad. Mount in C13.\nCondition: Control  
+ |  Time point: 0.0h  |  Replicate: 2\nImaging starts: 17:22 on 2026-04-05\
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-0h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-0h-R2 | C13 → M2
+DTSTART;TZID=America/Los_Angeles:20260405T172200
+DTEND;TZID=America/Los_Angeles:20260405T172700
+UID:58602a06-9a0d-4f09-8036-64b65c3b72cc
+DESCRIPTION:Place C13 on M2. Imaging runs for 30 min.\nDone at: 17:52\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-0h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-0h-R2 | Free C13 & M2
+DTSTART;TZID=America/Los_Angeles:20260405T175200
+DTEND;TZID=America/Los_Angeles:20260405T175700
+UID:74d9a8f8-07ad-4919-92a2-6bbad8152143
+DESCRIPTION:Remove C13 from M2. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-0h-R2 → C13
+DTSTART;TZID=America/Los_Angeles:20260405T191700
+DTEND;TZID=America/Los_Angeles:20260405T191800
+UID:4fd3151c-450e-4e1d-b764-cfe952897b86
+DESCRIPTION:Transfer root to agar pad. Mount in C13.\nCondition: Drought  
+ |  Time point: 0.0h  |  Replicate: 2\nImaging starts: 19:18 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-0h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-0h-R2 | C13 → M3
+DTSTART;TZID=America/Los_Angeles:20260405T191800
+DTEND;TZID=America/Los_Angeles:20260405T192300
+UID:5feec380-4a2b-4240-81f0-ca2f39192458
+DESCRIPTION:Place C13 on M3. Imaging runs for 30 min.\nDone at: 19:48\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-0h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-0h-R2 | Free C13 & M3
+DTSTART;TZID=America/Los_Angeles:20260405T194800
+DTEND;TZID=America/Los_Angeles:20260405T195300
+UID:b3c6664c-5793-4d53-badd-c63d14f6672c
+DESCRIPTION:Remove C13 from M3. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-0h-R3 → C13
+DTSTART;TZID=America/Los_Angeles:20260405T194800
+DTEND;TZID=America/Los_Angeles:20260405T195800
+UID:13ffd91f-83f4-440b-b65c-4dea66c4fc73
+DESCRIPTION:Transfer root to agar pad. Mount in C13.\nCondition: Control  
+ |  Time point: 0.0h  |  Replicate: 3\nImaging starts: 19:58 on 2026-04-05\
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-0h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-0h-R3 | C13 → M4
+DTSTART;TZID=America/Los_Angeles:20260405T195800
+DTEND;TZID=America/Los_Angeles:20260405T200300
+UID:4261b860-c5d6-47fb-8218-aaf9570e5d15
+DESCRIPTION:Place C13 on M4. Imaging runs for 30 min.\nDone at: 20:28\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-0h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-0h-R3 | Free C13 & M4
+DTSTART;TZID=America/Los_Angeles:20260405T202800
+DTEND;TZID=America/Los_Angeles:20260405T203300
+UID:08ac5d81-b435-4b0d-99cc-5a77109cbb34
+DESCRIPTION:Remove C13 from M4. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-0h-R1 → C13
+DTSTART;TZID=America/Los_Angeles:20260405T202800
+DTEND;TZID=America/Los_Angeles:20260405T203800
+UID:33f3d6ef-7c49-4957-a14a-9ad4d6327b2f
+DESCRIPTION:Transfer root to agar pad. Mount in C13.\nCondition: Control  
+ |  Time point: 0.0h  |  Replicate: 1\nImaging starts: 20:38 on 2026-04-05\
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-0h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-0h-R1 | C13 → M5
+DTSTART;TZID=America/Los_Angeles:20260405T203800
+DTEND;TZID=America/Los_Angeles:20260405T204300
+UID:a48a7f93-431d-4c3b-b6ac-e7d5b66a990e
+DESCRIPTION:Place C13 on M5. Imaging runs for 30 min.\nDone at: 21:08\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-0h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-0h-R1 | Free C13 & M5
+DTSTART;TZID=America/Los_Angeles:20260405T210800
+DTEND;TZID=America/Los_Angeles:20260405T211300
+UID:5cda9208-e16f-44c0-879f-5bcd81da58b1
+DESCRIPTION:Remove C13 from M5. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-0h-R4 → C13
+DTSTART;TZID=America/Los_Angeles:20260405T213000
+DTEND;TZID=America/Los_Angeles:20260405T214000
+UID:a34eb3e2-16c5-4c56-8943-6df418d73423
+DESCRIPTION:Transfer root to agar pad. Mount in C13.\nCondition: Control  
+ |  Time point: 0.0h  |  Replicate: 4\nImaging starts: 21:40 on 2026-04-05\
+ n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-0h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-0h-R4 | C13 → M1
+DTSTART;TZID=America/Los_Angeles:20260405T214000
+DTEND;TZID=America/Los_Angeles:20260405T214500
+UID:4e781595-6a61-43f8-9119-aade6d34960e
+DESCRIPTION:Place C13 on M1. Imaging runs for 30 min.\nDone at: 22:10\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-0h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-0h-R4 | Free C13 & M1
+DTSTART;TZID=America/Los_Angeles:20260405T221000
+DTEND;TZID=America/Los_Angeles:20260405T221500
+UID:7d23cf52-c680-4cc1-ab65-10adc1cbd545
+DESCRIPTION:Remove C13 from M1. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-0h-R4 → C15
+DTSTART;TZID=America/Los_Angeles:20260405T102200
+DTEND;TZID=America/Los_Angeles:20260405T102300
+UID:757c7492-3f43-4824-af3a-e5e91e6f761d
+DESCRIPTION:Transfer root to agar pad. Mount in C15.\nCondition: Drought  
+ |  Time point: 0.0h  |  Replicate: 4\nImaging starts: 10:23 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-0h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-0h-R4 | C15 → M6
+DTSTART;TZID=America/Los_Angeles:20260405T102300
+DTEND;TZID=America/Los_Angeles:20260405T102800
+UID:b982eb7b-ee95-405f-8a37-5b6afab13cb2
+DESCRIPTION:Place C15 on M6. Imaging runs for 30 min.\nDone at: 10:53\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-0h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-0h-R4 | Free C15 & M6
+DTSTART;TZID=America/Los_Angeles:20260405T105300
+DTEND;TZID=America/Los_Angeles:20260405T105800
+UID:062d9b74-e73a-4f0c-b899-2f322078952c
+DESCRIPTION:Remove C15 from M6. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-0h-R3 → C14
+DTSTART;TZID=America/Los_Angeles:20260405T124000
+DTEND;TZID=America/Los_Angeles:20260405T124100
+UID:15ca2ac2-cc75-4fe4-a285-493ce9d3df78
+DESCRIPTION:Transfer root to agar pad. Mount in C14.\nCondition: Drought  
+ |  Time point: 0.0h  |  Replicate: 3\nImaging starts: 12:41 on 2026-04-05\
+ n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-0h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-0h-R3 | C14 → M7
+DTSTART;TZID=America/Los_Angeles:20260405T124100
+DTEND;TZID=America/Los_Angeles:20260405T124600
+UID:35207350-8e8c-4a42-b4ff-56fef02339a4
+DESCRIPTION:Place C14 on M7. Imaging runs for 30 min.\nDone at: 13:11\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-0h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-0h-R3 | Free C14 & M7
+DTSTART;TZID=America/Los_Angeles:20260405T131100
+DTEND;TZID=America/Los_Angeles:20260405T131600
+UID:0ee08654-ada0-4a3a-b169-9b7ab82b4313
+DESCRIPTION:Remove C14 from M7. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-24h-R4 → C17
+DTSTART;TZID=America/Los_Angeles:20260404T100000
+DTEND;TZID=America/Los_Angeles:20260404T101000
+UID:ad767729-d726-4853-addb-898b4a94b9a0
+DESCRIPTION:Transfer root to agar pad. Mount in C17.\nCondition: Control  
+ |  Time point: 24.0h  |  Replicate: 4\nImaging starts: 10:10 on 2026-04-05
+ \n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-24h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-24h-R4 | C17 → M2
+DTSTART;TZID=America/Los_Angeles:20260405T101000
+DTEND;TZID=America/Los_Angeles:20260405T101500
+UID:6931b57c-98e6-41b5-9c14-84fa9ffb2d66
+DESCRIPTION:Place C17 on M2. Imaging runs for 30 min.\nDone at: 10:40\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-24h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-24h-R4 | Free C17 & M2
+DTSTART;TZID=America/Los_Angeles:20260405T104000
+DTEND;TZID=America/Los_Angeles:20260405T104500
+UID:21975f9a-525b-469f-8a33-d6cb0fb5d824
+DESCRIPTION:Remove C17 from M2. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-24h-R3 → C18
+DTSTART;TZID=America/Los_Angeles:20260404T101000
+DTEND;TZID=America/Los_Angeles:20260404T101100
+UID:99cb37a3-d7f4-4124-85c5-4209dce58f25
+DESCRIPTION:Transfer root to agar pad. Mount in C18.\nCondition: Control  
+ |  Time point: 24.0h  |  Replicate: 3\nImaging starts: 10:11 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-24h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-24h-R3 | C18 → M3
+DTSTART;TZID=America/Los_Angeles:20260405T101100
+DTEND;TZID=America/Los_Angeles:20260405T101600
+UID:38160563-6209-422e-a740-344273a79f01
+DESCRIPTION:Place C18 on M3. Imaging runs for 30 min.\nDone at: 10:41\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-24h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-24h-R3 | Free C18 & M3
+DTSTART;TZID=America/Los_Angeles:20260405T104100
+DTEND;TZID=America/Los_Angeles:20260405T104600
+UID:d39d6449-8a6a-46c2-9001-ae84a5559f5b
+DESCRIPTION:Remove C18 from M3. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-24h-R3 → C19
+DTSTART;TZID=America/Los_Angeles:20260404T101100
+DTEND;TZID=America/Los_Angeles:20260404T101200
+UID:00e9bf23-e765-45a7-a2a4-f494e331478f
+DESCRIPTION:Transfer root to agar pad. Mount in C19.\nCondition: Drought  
+ |  Time point: 24.0h  |  Replicate: 3\nImaging starts: 10:12 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-24h-R3
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-24h-R3 | C19 → M4
+DTSTART;TZID=America/Los_Angeles:20260405T101200
+DTEND;TZID=America/Los_Angeles:20260405T101700
+UID:2119cf98-fd68-41b1-932b-e9638cbd1035
+DESCRIPTION:Place C19 on M4. Imaging runs for 30 min.\nDone at: 10:42\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-24h-R3
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-24h-R3 | Free C19 & M4
+DTSTART;TZID=America/Los_Angeles:20260405T104200
+DTEND;TZID=America/Los_Angeles:20260405T104700
+UID:55aeeedd-c629-45e4-bbbb-c33bea46c509
+DESCRIPTION:Remove C19 from M4. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-24h-R1 → C20
+DTSTART;TZID=America/Los_Angeles:20260404T101200
+DTEND;TZID=America/Los_Angeles:20260404T101300
+UID:54858282-917b-49c6-b559-a7c353521672
+DESCRIPTION:Transfer root to agar pad. Mount in C20.\nCondition: Drought  
+ |  Time point: 24.0h  |  Replicate: 1\nImaging starts: 10:13 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-24h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-24h-R1 | C20 → M5
+DTSTART;TZID=America/Los_Angeles:20260405T101300
+DTEND;TZID=America/Los_Angeles:20260405T101800
+UID:8597ca7b-9fee-4ad1-8d21-9eb4c23d1e1e
+DESCRIPTION:Place C20 on M5. Imaging runs for 30 min.\nDone at: 10:43\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-24h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-24h-R1 | Free C20 & M5
+DTSTART;TZID=America/Los_Angeles:20260405T104300
+DTEND;TZID=America/Los_Angeles:20260405T104800
+UID:b17edfbb-9949-44e5-936e-1cf65fb0102b
+DESCRIPTION:Remove C20 from M5. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-24h-R2 → C21
+DTSTART;TZID=America/Los_Angeles:20260404T101300
+DTEND;TZID=America/Los_Angeles:20260404T101400
+UID:b5a1f7c8-bc98-4f58-817d-e11995f9a2c2
+DESCRIPTION:Transfer root to agar pad. Mount in C21.\nCondition: Control  
+ |  Time point: 24.0h  |  Replicate: 2\nImaging starts: 10:14 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-24h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-24h-R2 | C21 → M7
+DTSTART;TZID=America/Los_Angeles:20260405T101400
+DTEND;TZID=America/Los_Angeles:20260405T101900
+UID:823334bd-feb2-4c61-9af3-669116b20fd8
+DESCRIPTION:Place C21 on M7. Imaging runs for 30 min.\nDone at: 10:44\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-24h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-24h-R2 | Free C21 & M7
+DTSTART;TZID=America/Los_Angeles:20260405T104400
+DTEND;TZID=America/Los_Angeles:20260405T104900
+UID:51194f6a-de52-405e-abed-0888a1071ef7
+DESCRIPTION:Remove C21 from M7. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: CON-24h-R1 → C22
+DTSTART;TZID=America/Los_Angeles:20260404T101400
+DTEND;TZID=America/Los_Angeles:20260404T101500
+UID:deea4325-42b1-46d8-b258-241caf250d45
+DESCRIPTION:Transfer root to agar pad. Mount in C22.\nCondition: Control  
+ |  Time point: 24.0h  |  Replicate: 1\nImaging starts: 10:15 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: CON-24h-R1
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: CON-24h-R1 | C22 → M8
+DTSTART;TZID=America/Los_Angeles:20260405T101500
+DTEND;TZID=America/Los_Angeles:20260405T102000
+UID:77655128-4f2e-4cd6-b3d2-1bf30db4c5a3
+DESCRIPTION:Place C22 on M8. Imaging runs for 30 min.\nDone at: 10:45\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: CON-24h-R1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: CON-24h-R1 | Free C22 & M8
+DTSTART;TZID=America/Los_Angeles:20260405T104500
+DTEND;TZID=America/Los_Angeles:20260405T105000
+UID:e78a1095-9667-474d-a2fa-8e9ca69f01d0
+DESCRIPTION:Remove C22 from M8. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-24h-R4 → C23
+DTSTART;TZID=America/Los_Angeles:20260404T122000
+DTEND;TZID=America/Los_Angeles:20260404T123000
+UID:d6b2f331-f00e-4fdb-bee2-e4e5f18bb834
+DESCRIPTION:Transfer root to agar pad. Mount in C23.\nCondition: Drought  
+ |  Time point: 24.0h  |  Replicate: 4\nImaging starts: 12:30 on 2026-04-05
+ \n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-24h-R4
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-24h-R4 | C23 → M6
+DTSTART;TZID=America/Los_Angeles:20260405T123000
+DTEND;TZID=America/Los_Angeles:20260405T123500
+UID:5c2e824d-998f-4c78-bfc1-ad41cd8096e4
+DESCRIPTION:Place C23 on M6. Imaging runs for 30 min.\nDone at: 13:00\n
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-24h-R4
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-24h-R4 | Free C23 & M6
+DTSTART;TZID=America/Los_Angeles:20260405T130000
+DTEND;TZID=America/Los_Angeles:20260405T130500
+UID:3043c0c5-ee5a-4415-a3eb-2e4b4609b43a
+DESCRIPTION:Remove C23 from M6. Clean and return to pool.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] SETUP: DRO-24h-R2 → C24
+DTSTART;TZID=America/Los_Angeles:20260404T123000
+DTEND;TZID=America/Los_Angeles:20260404T123100
+UID:56e6f4ac-41e6-46fa-b36b-b09d2b39976c
+DESCRIPTION:Transfer root to agar pad. Mount in C24.\nCondition: Drought  
+ |  Time point: 24.0h  |  Replicate: 2\nImaging starts: 12:31 on 2026-04-05
+ \n\nNote: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Setup: DRO-24h-R2
+TRIGGER:-PT2M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] IMAGE: DRO-24h-R2 | C24 → M8
+DTSTART;TZID=America/Los_Angeles:20260405T123100
+DTEND;TZID=America/Los_Angeles:20260405T123600
+UID:ff2e8c23-f497-49a0-aac0-844186dc88bd
+DESCRIPTION:Place C24 on M8. Imaging runs for 30 min.\nDone at: 13:01\nNot
+ e: Batched setup (1 min)
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Place on scope: DRO-24h-R2
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[KinematicsExp] DONE: DRO-24h-R2 | Free C24 & M8
+DTSTART;TZID=America/Los_Angeles:20260405T130100
+DTEND;TZID=America/Los_Angeles:20260405T130600
+UID:50017dc0-32f5-4383-b0d7-0a4f97efb5c5
+DESCRIPTION:Remove C24 from M8. Clean and return to pool.
+END:VEVENT
+END:VCALENDAR
